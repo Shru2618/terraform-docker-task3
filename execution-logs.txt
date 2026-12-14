@@ -1,0 +1,32 @@
+TASK 3 – TERRAFORM EXECUTION LOGS
+
+Project: Terraform Docker Nginx Container
+
+1. terraform --version
+   Result: Terraform installed successfully.
+
+2. docker --version
+   Result: Docker installed successfully.
+
+3. terraform init
+   Result: Terraform initialized and Docker provider downloaded.
+
+4. terraform validate
+   Result: Configuration validated successfully.
+
+5. terraform plan
+   Result: Terraform generated an execution plan.
+
+6. terraform apply
+   Result: Nginx Docker image downloaded and container created successfully.
+
+7. docker ps
+   Result: Verified the running Nginx container.
+
+8. terraform state list
+   Result: Verified Terraform-managed resources.
+
+9. terraform destroy
+   Result: Terraform-managed resources destroyed successfully.
+
+End of execution log.
